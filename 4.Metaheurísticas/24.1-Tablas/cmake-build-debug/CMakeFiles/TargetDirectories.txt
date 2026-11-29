@@ -1,3 +1,0 @@
-C:/UNIVERSIDAD/AlgoritmosAvanzados/4.Metaheurísticas/24.1-Tablas/cmake-build-debug/CMakeFiles/24_1_Tablas.dir
-C:/UNIVERSIDAD/AlgoritmosAvanzados/4.Metaheurísticas/24.1-Tablas/cmake-build-debug/CMakeFiles/edit_cache.dir
-C:/UNIVERSIDAD/AlgoritmosAvanzados/4.Metaheurísticas/24.1-Tablas/cmake-build-debug/CMakeFiles/rebuild_cache.dir

@@ -1,3 +1,0 @@
-D:/2.ALGORITMOS_AVANZADOS/METAHEURISTICAS/ProyectoConPredecesores/cmake-build-debug/CMakeFiles/ProyectoConPredecesores.dir
-D:/2.ALGORITMOS_AVANZADOS/METAHEURISTICAS/ProyectoConPredecesores/cmake-build-debug/CMakeFiles/edit_cache.dir
-D:/2.ALGORITMOS_AVANZADOS/METAHEURISTICAS/ProyectoConPredecesores/cmake-build-debug/CMakeFiles/rebuild_cache.dir
